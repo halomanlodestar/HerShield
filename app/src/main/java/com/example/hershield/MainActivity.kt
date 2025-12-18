@@ -1,4 +1,4 @@
-package com.example.hershieldapp
+package com.example.hershield
 
 import android.Manifest
 import android.content.pm.PackageManager
